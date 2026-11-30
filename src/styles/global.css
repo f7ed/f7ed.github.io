@@ -140,6 +140,24 @@ h1 {
   line-height: 1.55;
 }
 
+.interests {
+  margin-top: 1.5rem;
+}
+
+.interests h2 {
+  margin: 0 0 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.interests ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;
