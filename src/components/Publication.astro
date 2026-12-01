@@ -23,6 +23,7 @@ const authors = publication.authors.split(',').map((name) => name.trim());
             ) : author}
           </>
         ))}
+        {publication.alphabetical && ' (alphabetical order)'}
       </span>
       <span>{publication.venue} · {publication.year}</span>
     </p>

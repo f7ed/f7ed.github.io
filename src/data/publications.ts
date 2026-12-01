@@ -6,6 +6,7 @@ export type PublicationLink = {
 export type Publication = {
   title: string;
   authors: string;
+  alphabetical?: boolean;
   venue: string;
   year: number;
   blurb?: string;
@@ -40,6 +41,17 @@ export const publications: Publication[] = [
 ];
 
 export const preprints: Publication[] = [
+  {
+    title: 'Edabits Generation with Quasi-Linear Communication Complexity',
+    authors: 'Alexander Bienstock, Daniel Escudero, Qijia Fan, Fengrun Liu, Yifan Song',
+    alphabetical: true,
+    venue: 'IACR ePrint 2026/2482',
+    year: 2026,
+    blurb: 'Generating edabits, a key building block for secure comparison and truncation in MPC, with quasi-linear communication.',
+    links: [
+      { label: 'ePrint', href: 'https://eprint.iacr.org/2026/2482' }
+    ]
+  },
   {
     title: 'Akita: A High-Performance Lattice-Based Polynomial Commitment Scheme',
     authors: 'Quang Dao, Omid Bodaghi, Amirhossein Khajehpour, Giuseppe Vitto, Mohammadtaghi Badakhshan, Markos Georghiades, Fengrun Liu, Jiapeng Zhang, Justin Thaler',
